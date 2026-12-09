@@ -16,6 +16,9 @@ My research focuses on **AI for Structural Biology**, **Biomolecular Foundation 
 - **[RouseAtlas](https://github.com/paolellopotanovic-ctrlxiaoke/RouseAtlas)**  
   Ensemble modeling and representation learning research for intrinsically disordered polymers.
 
+- **Structure-Conditioned RNA Generative Design** *(Manuscript in preparation · Private repository)*  
+  Discrete generative modeling and geometric graph neural networks for RNA inverse folding, RNA–protein complex design, and structure-constrained sequence optimization.
+
 ---
 
 #### Research Interests & Stack
