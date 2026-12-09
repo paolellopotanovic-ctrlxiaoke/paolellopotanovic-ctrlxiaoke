@@ -13,8 +13,8 @@ My research focuses on **AI for Structural Biology**, **Biomolecular Foundation 
 - **[PsiBind](https://github.com/paolellopotanovic-ctrlxiaoke/PsiBind)** *(RECOMB 2027 submission, Co-first author)*  
   Single-chain protein binding-interface prediction and residue-level representation extraction for binding-site and allostery analysis from monomer structures.
 
-- **[RouseAtlas](https://github.com/paolellopotanovic-ctrlxiaoke/RouseAtlas)**  
-  Ensemble modeling and representation learning research for intrinsically disordered polymers.
+- **RouseAtlas** *(Private repository)*  
+  Ensemble modeling for intrinsically disordered polymers.
 
 - **Structure-Conditioned RNA Generative Design** *(Manuscript in preparation · Private repository)*  
   Discrete generative modeling and geometric graph neural networks for RNA inverse folding, RNA–protein complex design, and structure-constrained sequence optimization.
